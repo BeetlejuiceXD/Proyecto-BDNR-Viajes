@@ -1,16 +1,21 @@
+import os
+
 from pymongo import MongoClient
 from cassandra.cluster import Cluster
 import pydgraph
 
 
 def connect_mongo():
-    client = MongoClient("mongodb://localhost:27017/")
+    client = MongoClient(
+        os.getenv("MONGO_URI", "mongodb://127.0.0.1:27017/"),
+        serverSelectionTimeoutMS=3000,
+    )
     db = client["travel_reservations"]
     return db
 
 
 def connect_cassandra():
-    cluster = Cluster(["127.0.0.1"])
+    cluster = Cluster([os.getenv("CASSANDRA_HOST", "127.0.0.1")])
     session = cluster.connect()
 
     session.execute("""
@@ -26,7 +31,7 @@ def connect_cassandra():
 
 
 def connect_dgraph():
-    client_stub = pydgraph.DgraphClientStub("localhost:9080")
+    client_stub = pydgraph.DgraphClientStub(os.getenv("DGRAPH_ADDR", "127.0.0.1:9080"))
     client = pydgraph.DgraphClient(client_stub)
     return client, client_stub
 

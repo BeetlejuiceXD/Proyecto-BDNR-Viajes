@@ -1,0 +1,20 @@
+{
+  "name": "viajes-bdnr-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "prepare-data": "python3 scripts/prepare_data.py",
+    "dev": "npm run prepare-data && vite --host 127.0.0.1",
+    "build": "npm run prepare-data && vite build",
+    "build:docker": "vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "vite": "8.3.5"
+  }
+}

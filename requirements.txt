@@ -1,3 +1,5 @@
-pymongo
-cassandra-driver
-pydgraph
+pymongo==4.20.2
+cassandra-driver==3.30.1
+pydgraph==25.2.0
+fastapi==0.165.2
+uvicorn==0.56.0

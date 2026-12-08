@@ -1,0 +1,217 @@
+<mxfile host="app.diagrams.net" agent="Codex">
+  <diagram id="viajes-architecture" name="Travel Data Architecture">
+    <mxGraphModel dx="1094" dy="1010" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1010" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="background" parent="1" style="rounded=0;arcSize=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1.5;shadow=0;" value="" vertex="1">
+          <mxGeometry height="965" width="1552" x="24" y="22" as="geometry" />
+        </mxCell>
+        <mxCell id="heading" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=32;fontStyle=1;fontColor=#173047;strokeColor=none;fillColor=none;" value="Non-Relational Travel Architecture" vertex="1">
+          <mxGeometry height="54" width="1100" x="80" y="47" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#728698;strokeColor=none;fillColor=none;" value="Atlas Viajes · One academic dataset, three database models, two interface modes" vertex="1">
+          <mxGeometry height="32" width="1250" x="80" y="102" as="geometry" />
+        </mxCell>
+        <mxCell id="real_lane" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#3C806D;strokeColor=none;fillColor=none;" value="REAL MODE  /  DATABASE QUERIES" vertex="1">
+          <mxGeometry height="30" width="600" x="80" y="149" as="geometry" />
+        </mxCell>
+        <mxCell id="demo_lane" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#B66F50;strokeColor=none;fillColor=none;" value="DEMO MODE  /  BUNDLED CSV SNAPSHOT" vertex="1">
+          <mxGeometry height="30" width="620" x="80" y="688" as="geometry" />
+        </mxCell>
+        <mxCell id="csv" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#EAF3FC;strokeColor=#D5E1E9;strokeWidth=1.5;shadow=1;" value="" vertex="1">
+          <mxGeometry height="145" width="215" x="80" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="csv_icon" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#3776AB;strokeColor=none;fontFamily=Arial;fontStyle=1;fontSize=18;fontColor=#FFFFFF;align=center;verticalAlign=middle;" value="CSV" vertex="1">
+          <mxGeometry height="46" width="46" x="164.5" y="279" as="geometry" />
+        </mxCell>
+        <mxCell id="csv_title" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#173047;strokeColor=none;fillColor=none;" value="14 CSV files" vertex="1">
+          <mxGeometry height="28" width="201" x="87" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="csv_subtitle" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#607487;strokeColor=none;fillColor=none;" value="2,520 sample rows · Data/" vertex="1">
+          <mxGeometry height="43" width="199" x="88" y="359" as="geometry" />
+        </mxCell>
+        <mxCell id="seed" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#E7F7F1;strokeColor=#D5E1E9;strokeWidth=1.5;shadow=1;" value="" vertex="1">
+          <mxGeometry height="145" width="215" x="365" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="seed_icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;verticalLabelPosition=bottom;verticalAlign=top;image=data:image/svg+xml,%3Csvg%20fill%3D%22%233776AB%22%20role%3D%22img%22%20viewBox%3D%220%200%2024%2024%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Ctitle%3EPython%3C%2Ftitle%3E%3Cpath%20d%3D%22M11.858%200c-.978.005-1.913.088-2.736.234C6.7.662%206.26%201.558%206.26%203.21v2.182h5.725v.727H4.111c-1.664%200-3.121%201-3.577%202.903-.526%202.181-.549%203.542%200%205.82.407%201.694%201.379%202.902%203.043%202.902h1.969v-2.616c0-1.89%201.635-3.557%203.576-3.557h5.72c1.591%200%202.862-1.31%202.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18%2018%200%200%200%2011.858%200M8.762%201.755c.591%200%201.074.491%201.074%201.095%200%20.601-.483%201.087-1.074%201.087A1.08%201.08%200%200%201%207.688%202.85c0-.604.48-1.095%201.074-1.095m9.656%204.364v2.543c0%201.971-1.671%203.63-3.577%203.63H9.122c-1.566%200-2.862%201.34-2.862%202.91v5.452c0%201.551%201.349%202.464%202.862%202.91%201.813.532%203.55.628%205.72%200%201.44-.418%202.862-1.258%202.862-2.91V18.47h-5.719v-.727h8.582c1.664%200%202.284-1.16%202.862-2.903.598-1.793.573-3.518%200-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216%2013.807a1.08%201.08%200%200%201%201.074%201.088c0%20.604-.48%201.094-1.074%201.094-.592%200-1.075-.49-1.075-1.094%200-.601.483-1.088%201.075-1.088%22%2F%3E%3C%2Fsvg%3E;" value="" vertex="1">
+          <mxGeometry height="52" width="52" x="446.5" y="276" as="geometry" />
+        </mxCell>
+        <mxCell id="seed_title" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#173047;strokeColor=none;fillColor=none;" value="Python seed" vertex="1">
+          <mxGeometry height="28" width="201" x="372" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="seed_subtitle" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#607487;strokeColor=none;fillColor=none;" value="seed.py · loads once at startup" vertex="1">
+          <mxGeometry height="43" width="199" x="373" y="359" as="geometry" />
+        </mxCell>
+        <mxCell id="mongo" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#EAF6ED;strokeColor=#D5E1E9;strokeWidth=1.5;shadow=1;" value="" vertex="1">
+          <mxGeometry height="125" width="240" x="665" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="mongo_icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;verticalLabelPosition=bottom;verticalAlign=top;image=data:image/svg+xml,%3Csvg%20fill%3D%22%2347A248%22%20role%3D%22img%22%20viewBox%3D%220%200%2024%2024%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Ctitle%3EMongoDB%3C%2Ftitle%3E%3Cpath%20d%3D%22M17.193%209.555c-1.264-5.58-4.252-7.414-4.573-8.115-.28-.394-.53-.954-.735-1.44-.036.495-.055.685-.523%201.184-.723.566-4.438%203.682-4.74%2010.02-.282%205.912%204.27%209.435%204.888%209.884l.07.05A73.49%2073.49%200%200111.91%2024h.481c.114-1.032.284-2.056.51-3.07.417-.296.604-.463.85-.693a11.342%2011.342%200%20003.639-8.464c.01-.814-.103-1.662-.197-2.218zm-5.336%208.195s0-8.291.275-8.29c.213%200%20.49%2010.695.49%2010.695-.381-.045-.765-1.76-.765-2.405z%22%2F%3E%3C%2Fsvg%3E;" value="" vertex="1">
+          <mxGeometry height="52" width="52" x="759" y="201" as="geometry" />
+        </mxCell>
+        <mxCell id="mongo_title" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#173047;strokeColor=none;fillColor=none;" value="MongoDB" vertex="1">
+          <mxGeometry height="28" width="226" x="672" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="mongo_subtitle" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#607487;strokeColor=none;fillColor=none;" value="Documents · packages, flights" vertex="1">
+          <mxGeometry height="23" width="224" x="673" y="284" as="geometry" />
+        </mxCell>
+        <mxCell id="cassandra" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#F0EFF9;strokeColor=#D5E1E9;strokeWidth=1.5;shadow=1;" value="" vertex="1">
+          <mxGeometry height="125" width="240" x="665" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="cassandra_icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;verticalLabelPosition=bottom;verticalAlign=top;image=data:image/svg+xml,%3Csvg%20fill%3D%22%231287B1%22%20role%3D%22img%22%20viewBox%3D%220%200%2024%2024%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Ctitle%3EApache%20Cassandra%3C%2Ftitle%3E%3Cpath%20d%3D%22M10.374%2010.53a3.102%203.102%200%200%201-.428-.222l.555.143c0%20.02-.01.036-.01.055l-.117.025zm-.283%201.506-.315.253.852-1.079-1.078.391c.002.017.009.033.009.05a.57.57%200%200%201-.184.42c.102.217.228.424.375.616a3.2%203.2%200%200%201%20.34-.651zm.717-2.347-.652-.82a.427.427%200%200%201-.506.162c-.054.073-.083.162-.13.24l1.258.463c.011-.015.019-.031.03-.045zm-1.666.444c-.07.314-.087.637-.05.956a.566.566%200%200%201%20.451.475l.946-.606c-.067-.022-.126-.06-.191-.088l-1.119-.08.64-.14a3.186%203.186%200%200%201-.668-.554l-.01.037zM20.1%2011.648c-.164.202.833%201.022.833%201.022s-1.654-1.022-2.234-.72c-.278.144.574.811%201.175%201.242-.428-.274-.982-.571-1.175-.408-.328.277%201.565%202.549%201.565%202.549s-2.145-2.322-2.36-2.209c-.214.114.593%201.224.593%201.224s-1.06-1.16-1.35-.959c-.29.202%201.514%203.218%201.514%203.218s-1.956-3.091-2.763-2.574c1.268%202.782.795%203.18.795%203.18s-.162-2.839-1.742-2.764c-.795.038.379%202.12.379%202.12s-1.08-1.902-1.8-1.864c1.326%202.51.854%203.53.854%203.53s.219-2.143-1.58-3.336c.682.606-.427%203.336-.427%203.336s.976-4.023-.719-3.256c-.268.121-.019%202.007-.019%202.007s-.34-2.158-.851-2.045c-.298.066-1.893%202.99-1.893%202.99s1.306-3.16.908-3.027c-.29.096-.833%201.4-.833%201.4s.265-1.287%200-1.363c-.264-.075-1.74%201.363-1.74%201.363s1.097-1.287.908-1.552c-.287-.402-.623-.42-1.022-.265-.581.226-1.363%201.287-1.363%201.287s.78-1.074.643-1.476c-.219-.647-2.46%201.249-2.46%201.249s1.325-1.25%201.022-1.514c-.303-.265-1.947-.183-2.46-.185-1.515-.004-2.039-.36-2.498-.724%201.987.997%203.803-.151%206.094.494l.21.06c-1.3-.558-2.144-1.378-2.226-2.354-.036-.416.074-.827.297-1.222.619-.4%201.29-.773%202.06-1.095a4%204%200%200%200-.064.698c0%202.44%202.203%204.417%204.92%204.417s4.92-1.977%204.92-4.417c0-.45-.083-.881-.223-1.29%201.431.404%202.45.968%203.132%201.335.022.092.045.184.053.279.024.274-.018.547-.11.814.095-.147.198-.288.28-.445.367-.997%201.855.227%201.855.227s-1.085-.454-1.06-.24c.026.215%201.628.96%201.628.96s-1.45-.455-1.362-.114c.088.34%201.817%201.703%201.817%201.703s-1.956-1.489-2.12-1.287zm-7.268%202.65.042-.008-.06.01zM9.256%209.753c.12.13.26.234.396.343l.927-.029-1.064-.788c-.093.154-.195.303-.26.474Zm10.62%203.44c.3.215.54.373.54.373s-.24-.181-.54-.374zM7.507%208.617c-.14.229-.214.492-.215.76a3.99%203.99%200%200%200%202.358%203.64c0-.005.002-.01.003-.014a3.19%203.19%200%200%201-.58-.788c-.648.099-.926-.794-.336-1.08a3.174%203.174%200%200%201%20.138-1.388%203.162%203.162%200%200%201-.52-1.36c-.296.07-.579.147-.848.23Zm1.488.82c.108-.24.243-.46.402-.661a.435.435%200%200%201%20.568-.557c.077-.059.166-.099.248-.15a16.17%2016.17%200%200%200-1.727.284c.114.388.272.76.509%201.084Zm2.285%203.928c1.4%200%202.633-.723%203.344-1.816a3.399%203.399%200%200%200-1.265-.539l-.297-.023.916.9-1.197-.467.704%201.078-1.074-.832-.012.006.347%201.278-.596-1.134-.098%201.33-.401-1.326-.472%201.261.114-1.359c-.006-.002-.01-.006-.015-.008l-.814%201.154.286-1.067c-.34.322-.605.713-.781%201.146.095.102.197.198.303.29.322.083.66.128%201.008.128zm10.145-4.434c.971-.567%201.716-1.955%201.716-1.955s-1.893%201.955-3.205%201.665c1.186-.934%201.766-2.549%201.766-2.549s-1.506%202.325-2.448%202.423c1.086-.959%201.54-2.322%201.54-2.322s-1.237%201.817-2.196%201.944c1.287-1.161%201.338-1.893%201.338-1.893s-1.781%202.302-2.499%201.943c.858-.934%201.439-2.12%201.439-2.12s-1.489%202.019-1.893%201.69c-.277-.05.454-.958.454-.958s-.908.807-1.16.606c.454-.278%201.236-1.64%201.236-1.64S16%207.505%2015.621%207.304l.731-1.483s-.73%201.483-1.715%201.23c.454-.58.63-1.112.63-1.112s-.756%201.213-1.69.885c-.22-.077.273-.635.273-.635s-.626.61-1.055.534c-.43-.076.025-.858.025-.858s-.757%201.186-.908%201.136c-.152-.05.075-.833.075-.833s-.555.908-.858.858c-.302-.05%200-.934%200-.934s-.328.984-.58.909c-.252-.076-.303-.656-.303-.656s-.068.788-.429.858c-2.725.53-5.728%201.69-9.489%205.45C3.887%2010.738%205.3%207.91%2011.962%207.659c5.044-.191%207.399%202.137%208.177%202.17C22.51%209.93%2024%207.633%2024%207.633s-1.489%201.716-2.574%201.3zm-7.74.872-.608.464v.001l.054.003a3.35%203.35%200%200%200%20.554-.468zm1.583-.426c0-.536-.237-.929-.594-1.217a3.178%203.178%200%200%201-.165.825.393.393%200%200%201-.328.681c-.154.233-.34.445-.549.63l.661.034-.995.237c-.025.018-.045.041-.07.058a3.194%203.194%200%200%201%201.536.691c.32-.574.504-1.235.504-1.94zM10.99%207.996a3.5%203.5%200%200%200-.785.46.427.427%200%200%201-.013.357l.885.643.023-.016-.36-1.262.627%201.12c.018-.006.04-.006.058-.011l-.02-1.251.398%201.163.477-1.15.016%201.268c.004.001.007.005.012.007l.713-1.005-.363%201.218.009.01%201.04-.69-.759%201.05.002.005.95-.34c.012-.016.028-.029.041-.045a.395.395%200%200%201%20.394-.632%203.43%203.43%200%200%200%20.27-.784%2013.99%2013.99%200%200%200-2.798-.168c-.286.011-.55.033-.817.053Z%22%2F%3E%3C%2Fsvg%3E;" value="" vertex="1">
+          <mxGeometry height="52" width="52" x="759" y="356" as="geometry" />
+        </mxCell>
+        <mxCell id="cassandra_title" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#173047;strokeColor=none;fillColor=none;" value="Cassandra" vertex="1">
+          <mxGeometry height="28" width="226" x="672" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="cassandra_subtitle" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#607487;strokeColor=none;fillColor=none;" value="History · query tables" vertex="1">
+          <mxGeometry height="23" width="224" x="673" y="439" as="geometry" />
+        </mxCell>
+        <mxCell id="dgraph" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFF2E9;strokeColor=#D5E1E9;strokeWidth=1.5;shadow=1;" value="" vertex="1">
+          <mxGeometry height="125" width="240" x="665" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="dgraph_icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;verticalLabelPosition=bottom;verticalAlign=top;image=data:image/svg+xml,%3Csvg%20fill%3D%22%23E50695%22%20role%3D%22img%22%20viewBox%3D%220%200%2024%2024%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Ctitle%3EDgraph%3C%2Ftitle%3E%3Cpath%20d%3D%22M18.22%204.319c.226-.414.349-.892.349-1.403A2.917%202.917%200%200015.653%200c-1.37%200-2.522.944-2.838%202.218-.272-.013-.544-.033-.815-.033-5.58%200-10.1%204.513-10.1%2010.1%200%202.74%201.1%205.23%202.871%207.047a2.916%202.916%200%2000-.588%201.752A2.917%202.917%200%20007.1%2024c1.241%200%202.295-.782%202.728-1.869a10.092%2010.092%200%200012.272-9.86%209.982%209.982%200%2000-3.88-7.952zm-2.554.381c-.162%200-.304-.013-.446-.064l-1.21%203.523%201.772-.284-2.489%204.067%202.075-.511-7.002%208.34c.35.317.556.783.556%201.307a1.78%201.78%200%2001-1.784%201.784c-.99%200-1.785-.795-1.785-1.784s.796-1.785%201.785-1.785c.226%200%20.446.045.653.13l1.978-4.326-1.933.524%203.142-4.5-1.933.465L14.521%204.3c-.4-.337-.64-.828-.64-1.371%200-.99.796-1.785%201.785-1.785s1.784.796%201.784%201.785c.007.97-.795%201.771-1.784%201.771z%22%2F%3E%3C%2Fsvg%3E;" value="" vertex="1">
+          <mxGeometry height="52" width="52" x="759" y="511" as="geometry" />
+        </mxCell>
+        <mxCell id="dgraph_title" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#173047;strokeColor=none;fillColor=none;" value="Dgraph" vertex="1">
+          <mxGeometry height="28" width="226" x="672" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="dgraph_subtitle" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#607487;strokeColor=none;fillColor=none;" value="Graph · social relations" vertex="1">
+          <mxGeometry height="23" width="224" x="673" y="594" as="geometry" />
+        </mxCell>
+        <mxCell id="api" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#E7F7F1;strokeColor=#D5E1E9;strokeWidth=1.5;shadow=1;" value="" vertex="1">
+          <mxGeometry height="145" width="215" x="1005" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="api_icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;verticalLabelPosition=bottom;verticalAlign=top;image=data:image/svg+xml,%3Csvg%20fill%3D%22%23009688%22%20role%3D%22img%22%20viewBox%3D%220%200%2024%2024%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Ctitle%3EFastAPI%3C%2Ftitle%3E%3Cpath%20d%3D%22M12%20.0387C5.3729.0384.0003%205.3931%200%2011.9988c-.001%206.6066%205.372%2011.9628%2012%2011.9625%206.628.0003%2012.001-5.3559%2012-11.9625-.0003-6.6057-5.3729-11.9604-12-11.96m-.829%205.4153h7.55l-7.5805%205.3284h5.1828L5.279%2018.5436q2.9466-6.5444%205.892-13.0896%22%2F%3E%3C%2Fsvg%3E;" value="" vertex="1">
+          <mxGeometry height="52" width="52" x="1086.5" y="321" as="geometry" />
+        </mxCell>
+        <mxCell id="api_title" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#173047;strokeColor=none;fillColor=none;" value="FastAPI" vertex="1">
+          <mxGeometry height="28" width="201" x="1012" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="api_subtitle" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#607487;strokeColor=none;fillColor=none;" value="api.py · read-only routes" vertex="1">
+          <mxGeometry height="43" width="199" x="1013" y="404" as="geometry" />
+        </mxCell>
+        <mxCell id="react" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#E7F8FC;strokeColor=#D5E1E9;strokeWidth=1.5;shadow=1;" value="" vertex="1">
+          <mxGeometry height="145" width="230" x="1300" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="react_icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;verticalLabelPosition=bottom;verticalAlign=top;image=data:image/svg+xml,%3Csvg%20fill%3D%22%2361DAFB%22%20role%3D%22img%22%20viewBox%3D%220%200%2024%2024%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Ctitle%3EReact%3C%2Ftitle%3E%3Cpath%20d%3D%22M14.23%2012.004a2.236%202.236%200%200%201-2.235%202.236%202.236%202.236%200%200%201-2.236-2.236%202.236%202.236%200%200%201%202.235-2.236%202.236%202.236%200%200%201%202.236%202.236zm2.648-10.69c-1.346%200-3.107.96-4.888%202.622-1.78-1.653-3.542-2.602-4.887-2.602-.41%200-.783.093-1.106.278-1.375.793-1.683%203.264-.973%206.365C1.98%208.917%200%2010.42%200%2012.004c0%201.59%201.99%203.097%205.043%204.03-.704%203.113-.39%205.588.988%206.38.32.187.69.275%201.102.275%201.345%200%203.107-.96%204.888-2.624%201.78%201.654%203.542%202.603%204.887%202.603.41%200%20.783-.09%201.106-.275%201.374-.792%201.683-3.263.973-6.365C22.02%2015.096%2024%2013.59%2024%2012.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38-.318-.184-.688-.277-1.092-.278zm-.005%201.09v.006c.225%200%20.406.044.558.127.666.382.955%201.835.73%203.704-.054.46-.142.945-.25%201.44-.96-.236-2.006-.417-3.107-.534-.66-.905-1.345-1.727-2.035-2.447%201.592-1.48%203.087-2.292%204.105-2.295zm-9.77.02c1.012%200%202.514.808%204.11%202.28-.686.72-1.37%201.537-2.02%202.442-1.107.117-2.154.298-3.113.538-.112-.49-.195-.964-.254-1.42-.23-1.868.054-3.32.714-3.707.19-.09.4-.127.563-.132zm4.882%203.05c.455.468.91.992%201.36%201.564-.44-.02-.89-.034-1.345-.034-.46%200-.915.01-1.36.034.44-.572.895-1.096%201.345-1.565zM12%208.1c.74%200%201.477.034%202.202.093.406.582.802%201.203%201.183%201.86.372.64.71%201.29%201.018%201.946-.308.655-.646%201.31-1.013%201.95-.38.66-.773%201.288-1.18%201.87-.728.063-1.466.098-2.21.098-.74%200-1.477-.035-2.202-.093-.406-.582-.802-1.204-1.183-1.86-.372-.64-.71-1.29-1.018-1.946.303-.657.646-1.313%201.013-1.954.38-.66.773-1.286%201.18-1.868.728-.064%201.466-.098%202.21-.098zm-3.635.254c-.24.377-.48.763-.704%201.16-.225.39-.435.782-.635%201.174-.265-.656-.49-1.31-.676-1.947.64-.15%201.315-.283%202.015-.386zm7.26%200c.695.103%201.365.23%202.006.387-.18.632-.405%201.282-.66%201.933-.2-.39-.41-.783-.64-1.174-.225-.392-.465-.774-.705-1.146zm3.063.675c.484.15.944.317%201.375.498%201.732.74%202.852%201.708%202.852%202.476-.005.768-1.125%201.74-2.857%202.475-.42.18-.88.342-1.355.493-.28-.958-.646-1.956-1.1-2.98.45-1.017.81-2.01%201.085-2.964zm-13.395.004c.278.96.645%201.957%201.1%202.98-.45%201.017-.812%202.01-1.086%202.964-.484-.15-.944-.318-1.37-.5-1.732-.737-2.852-1.706-2.852-2.474%200-.768%201.12-1.742%202.852-2.476.42-.18.88-.342%201.356-.494zm11.678%204.28c.265.657.49%201.312.676%201.948-.64.157-1.316.29-2.016.39.24-.375.48-.762.705-1.158.225-.39.435-.788.636-1.18zm-9.945.02c.2.392.41.783.64%201.175.23.39.465.772.705%201.143-.695-.102-1.365-.23-2.006-.386.18-.63.406-1.282.66-1.933zM17.92%2016.32c.112.493.2.968.254%201.423.23%201.868-.054%203.32-.714%203.708-.147.09-.338.128-.563.128-1.012%200-2.514-.807-4.11-2.28.686-.72%201.37-1.536%202.02-2.44%201.107-.118%202.154-.3%203.113-.54zm-11.83.01c.96.234%202.006.415%203.107.532.66.905%201.345%201.727%202.035%202.446-1.595%201.483-3.092%202.295-4.11%202.295-.22-.005-.406-.05-.553-.132-.666-.38-.955-1.834-.73-3.703.054-.46.142-.944.25-1.438zm4.56.64c.44.02.89.034%201.345.034.46%200%20.915-.01%201.36-.034-.44.572-.895%201.095-1.345%201.565-.455-.47-.91-.993-1.36-1.565z%22%2F%3E%3C%2Fsvg%3E;" value="" vertex="1">
+          <mxGeometry height="52" width="52" x="1389" y="321" as="geometry" />
+        </mxCell>
+        <mxCell id="react_title" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#173047;strokeColor=none;fillColor=none;" value="React · Atlas" vertex="1">
+          <mxGeometry height="28" width="216" x="1307" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="react_subtitle" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#607487;strokeColor=none;fillColor=none;" value="Explore · social · history · lab" vertex="1">
+          <mxGeometry height="43" width="214" x="1308" y="404" as="geometry" />
+        </mxCell>
+        <mxCell id="prepare" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFF5E9;strokeColor=#D5E1E9;strokeWidth=1.5;shadow=1;" value="" vertex="1">
+          <mxGeometry height="120" width="215" x="365" y="755" as="geometry" />
+        </mxCell>
+        <mxCell id="prepare_icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;verticalLabelPosition=bottom;verticalAlign=top;image=data:image/svg+xml,%3Csvg%20fill%3D%22%233776AB%22%20role%3D%22img%22%20viewBox%3D%220%200%2024%2024%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Ctitle%3EPython%3C%2Ftitle%3E%3Cpath%20d%3D%22M11.858%200c-.978.005-1.913.088-2.736.234C6.7.662%206.26%201.558%206.26%203.21v2.182h5.725v.727H4.111c-1.664%200-3.121%201-3.577%202.903-.526%202.181-.549%203.542%200%205.82.407%201.694%201.379%202.902%203.043%202.902h1.969v-2.616c0-1.89%201.635-3.557%203.576-3.557h5.72c1.591%200%202.862-1.31%202.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18%2018%200%200%200%2011.858%200M8.762%201.755c.591%200%201.074.491%201.074%201.095%200%20.601-.483%201.087-1.074%201.087A1.08%201.08%200%200%201%207.688%202.85c0-.604.48-1.095%201.074-1.095m9.656%204.364v2.543c0%201.971-1.671%203.63-3.577%203.63H9.122c-1.566%200-2.862%201.34-2.862%202.91v5.452c0%201.551%201.349%202.464%202.862%202.91%201.813.532%203.55.628%205.72%200%201.44-.418%202.862-1.258%202.862-2.91V18.47h-5.719v-.727h8.582c1.664%200%202.284-1.16%202.862-2.903.598-1.793.573-3.518%200-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216%2013.807a1.08%201.08%200%200%201%201.074%201.088c0%20.604-.48%201.094-1.074%201.094-.592%200-1.075-.49-1.075-1.094%200-.601.483-1.088%201.075-1.088%22%2F%3E%3C%2Fsvg%3E;" value="" vertex="1">
+          <mxGeometry height="52" width="52" x="446.5" y="766" as="geometry" />
+        </mxCell>
+        <mxCell id="prepare_title" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#173047;strokeColor=none;fillColor=none;" value="prepare_data.py" vertex="1">
+          <mxGeometry height="28" width="201" x="372" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="prepare_subtitle" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#607487;strokeColor=none;fillColor=none;" value="Build-time CSV transform" vertex="1">
+          <mxGeometry height="18" width="199" x="373" y="849" as="geometry" />
+        </mxCell>
+        <mxCell id="json" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFF5E9;strokeColor=#D5E1E9;strokeWidth=1.5;shadow=1;" value="" vertex="1">
+          <mxGeometry height="120" width="240" x="665" y="755" as="geometry" />
+        </mxCell>
+        <mxCell id="json_icon" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#C67552;strokeColor=none;fontFamily=Arial;fontStyle=1;fontSize=18;fontColor=#FFFFFF;align=center;verticalAlign=middle;" value="{}" vertex="1">
+          <mxGeometry height="46" width="46" x="762" y="769" as="geometry" />
+        </mxCell>
+        <mxCell id="json_title" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#173047;strokeColor=none;fillColor=none;" value="demo-data.json" vertex="1">
+          <mxGeometry height="28" width="226" x="672" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="json_subtitle" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#607487;strokeColor=none;fillColor=none;" value="Bundled in the Vite build" vertex="1">
+          <mxGeometry height="18" width="224" x="673" y="849" as="geometry" />
+        </mxCell>
+        <mxCell id="csv_to_seed" edge="1" parent="1" source="csv" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#9BB0C1;strokeWidth=3;exitX=1;exitY=0.48;exitDx=0;exitDy=0;entryX=0;entryY=0.48;entryDx=0;entryDy=0;flowAnimation=1;" target="seed" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="seed_to_mongo" edge="1" parent="1" source="seed" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#9BB0C1;strokeWidth=3;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;flowAnimation=1;" target="mongo" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="337" />
+              <mxPoint x="620" y="252" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seed_to_cassandra" edge="1" parent="1" source="seed" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#9BB0C1;strokeWidth=3;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;flowAnimation=1;" target="cassandra" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="337" />
+              <mxPoint x="620" y="407" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seed_to_dgraph" edge="1" parent="1" source="seed" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#9BB0C1;strokeWidth=3;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;flowAnimation=1;" target="dgraph" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="337" />
+              <mxPoint x="620" y="562" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mongo_to_api" edge="1" parent="1" source="mongo" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#76AB91;strokeWidth=3;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;flowAnimation=1;" target="api" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="955" y="252" />
+              <mxPoint x="955" y="345" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cassandra_to_api" edge="1" parent="1" source="cassandra" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#8978AB;strokeWidth=3;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;flowAnimation=1;" target="api" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="950" y="407" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dgraph_to_api" edge="1" parent="1" source="dgraph" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#C68C6F;strokeWidth=3;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;flowAnimation=1;" target="api" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="955" y="562" />
+              <mxPoint x="955" y="420" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="api_to_react" edge="1" parent="1" source="api" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#9BB0C1;strokeWidth=3;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;flowAnimation=1;" target="react" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="csv_to_prepare" edge="1" parent="1" source="csv" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#D2A48B;strokeWidth=3;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;flowAnimation=1;" target="prepare" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="325" y="485" />
+              <mxPoint x="325" y="815" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="prepare_to_json" edge="1" parent="1" source="prepare" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#D2A48B;strokeWidth=3;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;flowAnimation=1;" target="json" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="json_to_react" edge="1" parent="1" source="json" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#D2A48B;strokeWidth=3;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.8;entryDx=0;entryDy=0;flowAnimation=1;" target="react" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1255" y="815" />
+              <mxPoint x="1255" y="430" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="docker_bg" parent="1" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#F1F6FA;strokeColor=#DDE8F0;strokeWidth=1.5;shadow=0;" value="" vertex="1">
+          <mxGeometry height="65" width="1450" x="80" y="914" as="geometry" />
+        </mxCell>
+        <mxCell id="docker_icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;verticalLabelPosition=bottom;verticalAlign=top;image=data:image/svg+xml,%3Csvg%20fill%3D%22%232496ED%22%20role%3D%22img%22%20viewBox%3D%220%200%2024%2024%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Ctitle%3EDocker%3C%2Ftitle%3E%3Cpath%20d%3D%22M20.5%205A2.5%202.5%200%200%200%2018%207.5%202.5%202.5%200%200%200%2015.5%205H12v2a3%203%200%200%200%203%203h1.5v1.5H15A4.5%204.5%200%200%201%2010.5%207V5H4a4%204%200%200%200-4%204v6a4%204%200%200%200%204%204h11a4%204%200%200%200%204-4v-5h2a3%203%200%200%200%203-3V5Z%22%2F%3E%3C%2Fsvg%3E;" value="" vertex="1">
+          <mxGeometry height="48" width="48" x="106" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="docker_title" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#173047;strokeColor=none;fillColor=none;" value="Docker Compose" vertex="1">
+          <mxGeometry height="28" width="250" x="180" y="921" as="geometry" />
+        </mxCell>
+        <mxCell id="docker_note" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontStyle=0;fontColor=#617A8A;strokeColor=none;fillColor=none;" value="MongoDB · Cassandra · Dgraph · seed · app   |   Named volumes for database data   |   Node/Vite build stage" vertex="1">
+          <mxGeometry height="23" width="1280" x="180" y="949" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
