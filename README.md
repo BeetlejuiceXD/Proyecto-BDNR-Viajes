@@ -12,7 +12,9 @@ The original course project provides 24 console queries across MongoDB, Cassandr
 
 ## Video
 
-<!-- Demo video to be added. -->
+
+https://github.com/user-attachments/assets/eb3f8d58-d39d-4109-a4fd-73eefac67afd
+
 
 ## Install and run
 
